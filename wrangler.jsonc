@@ -1,0 +1,17 @@
+{
+  "name": "telegram-shop-worker",
+  "main": "src/index.js",
+  "compatibility_date": "2026-05-27",
+  "d1_databases": [
+    {
+      "binding": "shop_db",
+      "database_name": "shop_db",
+      "database_id": "e07a0c1a-59b7-4af0-875c-a94a3ffd67e4"
+    }
+  ],
+  "vars": {
+      "XUI_BASE_URL": "https://tr.akjdfaa.ir:2053/rDpCILTfzQCBSr9V8D",
+      "XUI_USERNAME": "root",
+      "XUI_PASSWORD": "root"
+    }
+}
