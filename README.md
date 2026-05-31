@@ -25,7 +25,7 @@
 ### 1️⃣ کلون کردن پروژه
 
 ```bash
-git clone https://github.com/yourusername/sell-bot.git
+git clone https://github.com/Ali-jafari-sell/sell-bot.git
 cd sell-bot
 ```
 
@@ -247,8 +247,8 @@ npm start
 ## 📞 تماس و پشتیبانی
 
 برای سؤالات و مشکلات:
-- 🔗 Issues: [GitHub Issues](https://github.com/yourusername/sell-bot/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/yourusername/sell-bot/discussions)
+- 🔗 Issues: [GitHub Issues](https://github.com/Ali-jafari-sell/sell-bot/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/Ali-jafari-sell/sell-bot/discussions)
 
 ## ⚠️ نکات امنیتی مهم
 
