@@ -11,7 +11,7 @@
 ## 📁 ساختار پروژه (برای GitHub)
 
 ```
-telegram-shop-worker/
+sell-bot/
 │
 ├── 📁 src/                          # کد منبع
 │   ├── index.js                     # فایل اصلی Worker
@@ -107,7 +107,7 @@ telegram-shop-worker/
 ```bash
 # روی GitHub
 # 1. رفتید به https://github.com/new
-# 2. نام کردید: telegram-shop-worker
+# 2. نام کردید: sell-bot
 # 3. توضیح: "Telegram VIP Shop Bot on Cloudflare Workers"
 # 4. کلیک "Create repository"
 ```
@@ -115,7 +115,7 @@ telegram-shop-worker/
 ### 🔹 مرحله 2: Clone و Push
 
 ```bash
-cd /path/to/telegram-shop-worker
+cd /path/to/sell-bot
 
 # ایجاد اطلاعات Git
 git init
@@ -123,7 +123,7 @@ git add .
 git commit -m "Initial commit: Complete telegram shop bot"
 
 # اضافه کردن Remote
-git remote add origin https://github.com/YOUR_USERNAME/telegram-shop-worker.git
+git remote add origin https://github.com/YOUR_USERNAME/sell-bot.git
 git branch -M main
 
 # Push کردن
@@ -172,8 +172,8 @@ git push -u origin main
 ### برای ادیت کد:
 ```bash
 # Clone از GitHub
-git clone https://github.com/YOUR_USERNAME/telegram-shop-worker.git
-cd telegram-shop-worker
+git clone https://github.com/YOUR_USERNAME/sell-bot.git
+cd sell-bot
 
 # ایجاد Branch جدید
 git checkout -b feature/new-feature

@@ -25,8 +25,8 @@
 ### 1️⃣ کلون کردن پروژه
 
 ```bash
-git clone https://github.com/yourusername/telegram-shop-worker.git
-cd telegram-shop-worker
+git clone https://github.com/yourusername/sell-bot.git
+cd sell-bot
 ```
 
 ### 2️⃣ نصب وابستگی‌ها
@@ -41,7 +41,7 @@ npm install
 
 ```jsonc
 {
-  "name": "telegram-shop-worker",
+  "name": "sell-bot",
   "main": "src/index.js",
   "compatibility_date": "2026-05-27",
   
@@ -118,7 +118,7 @@ curl https://api.telegram.org/botYOUR_BOT_TOKEN/getWebhookInfo
 ## 📁 ساختار فایل‌ها
 
 ```
-telegram-shop-worker/
+sell-bot/
 ├── src/
 │   ├── index.js              # فایل اصلی Worker
 │   ├── config.js             # تنظیمات و متغیرهای ثابت
@@ -247,8 +247,8 @@ npm start
 ## 📞 تماس و پشتیبانی
 
 برای سؤالات و مشکلات:
-- 🔗 Issues: [GitHub Issues](https://github.com/yourusername/telegram-shop-worker/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/yourusername/telegram-shop-worker/discussions)
+- 🔗 Issues: [GitHub Issues](https://github.com/yourusername/sell-bot/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/yourusername/sell-bot/discussions)
 
 ## ⚠️ نکات امنیتی مهم
 

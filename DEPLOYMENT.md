@@ -50,7 +50,7 @@ wrangler d1 execute shop_db --file schema.sql
 
 ```jsonc
 {
-  "name": "telegram-shop-worker",
+  "name": "sell-bot",
   "main": "src/index.js",
   "compatibility_date": "2026-05-27",
   
@@ -148,7 +148,7 @@ curl -X POST http://localhost:8787 \
 wrangler deploy --env production
 
 # پاسخ شامل URL خواهد بود
-# مثال: https://telegram-shop-worker.youraccount.workers.dev
+# مثال: https://sell-bot.youraccount.workers.dev
 ```
 
 ### استقرار نسخه Development
@@ -163,7 +163,7 @@ wrangler deploy --env development
 ```bash
 # جایگزینی با توکن و URL واقعی
 TOKEN="YOUR_BOT_TOKEN"
-URL="https://telegram-shop-worker.youraccount.workers.dev"
+URL="https://sell-bot.youraccount.workers.dev"
 
 # تنظیم Webhook
 curl -X POST "https://api.telegram.org/bot${TOKEN}/setWebhook" \
